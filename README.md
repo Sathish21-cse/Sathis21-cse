@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Sathish K.U</h1>
-<h3 align="center">🚀 Aspiring Software Developer | Backend Engineer | Java Specialist</h3>
+<h3 align="center"> Aspiring Software Developer | Backend Engineer | Java Specialist</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&center=true&vCenter=true&lines=Spring+Boot+Developer;Backend+Engineer;Cloud+Learner" />
@@ -14,7 +14,7 @@
 ## 🛠️ Tech Stack
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=java,python,c,html,css,bootstrap,tailwind,spring,mysql,git,github" />
+<img src="https://skillicons.dev/icons?i=java,html,css,bootstrap,tailwind,spring,mysql,git,github" />
 </p>
 
 ---
